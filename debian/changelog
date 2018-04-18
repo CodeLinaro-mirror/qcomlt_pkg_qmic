@@ -1,3 +1,23 @@
+qmic (0.0+1g4ad6350-1) buster; urgency=medium
+
+  [ Bjorn Andersson ]
+  * qmi: Annotate yyerror noreturn
+  * qmic: Adopt common list implementation
+  * parser: Move parser code from qmic.c to parser.c
+  * qmic: Move simple type array to common file
+  * parser: Move message parsing to parser.c
+  * parser: Move struct parser to parser.c
+  * parser: Tidy up parser after move
+  * qmic: Extract all generators into functions
+  * accessor: Move accessor generators to one file
+  * kernel: Introduce kernel-style generator
+  * kernel: Support static arrays
+
+  [ Khem Raj ]
+  * Makefile: Allow compiler/linker flags to be overridden
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Wed, 18 Apr 2018 13:29:23 +0200
+
 qmic (0.0+0+1c036374-1) jessie; urgency=low
 
   * Initial Release.
